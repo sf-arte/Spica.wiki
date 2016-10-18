@@ -20,6 +20,7 @@ Xcode 8 betaのバグでビルドが通らず苦労した。([issue](https://git
 
 ### Stanford
 <http://web.stanford.edu/class/cs193p/cgi-bin/drupal/>
+
 <https://github.com/sf-arte/Stanford>
 
 スタンフォード大のiOS開発のチュートリアルを用いて、Swiftの文法やXcode(開発用のIDE)の使い方を練習した。Swift 2で書かれていたが全てSwift 3に書き直した。([issue](https://github.com/sf-arte/Stanford/issues/2))([issue](https://github.com/sf-arte/Stanford/issues/4))
